@@ -1,0 +1,12 @@
+fastapi>=0.115.0
+uvicorn[standard]
+sqlalchemy>=2.0
+aiosqlite
+python-jose[cryptography]
+argon2-cffi
+pydantic[email]>=2.0
+python-dotenv
+httpx
+slowapi
+groq
+openpyxl
